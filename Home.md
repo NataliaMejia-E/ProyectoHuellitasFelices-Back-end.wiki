@@ -1,5 +1,5 @@
 # Bienvenidos al Proyecto-Huellitas wiki!
-Integrantes: Daniel Mejía, María Andrea Méndez y Natalia Mejía.
+Integrantes: Daniel Mejía, María Andrea Méndez y Natalia Mejía.\
 Clase: Desarrollo Web
 
 Diagrama de clases UML: (enlace para comentar)
