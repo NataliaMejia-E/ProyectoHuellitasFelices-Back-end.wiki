@@ -7,3 +7,6 @@ https://lucid.app/lucidchart/dbe6d869-7091-48ea-aa55-1163343443da/edit?viewport_
 
 Mockups: 
 https://www.figma.com/file/lH7yVjfnM5PK1mPjwXlcCb/Untitled?type=design&node-id=0%3A1&mode=dev&t=8ncpYALinBOBPTOQ-1
+
+Diagrama entidad-relacion
+<img width="707" alt="image" src="https://github.com/Natal-ia/Proyecto-Huellitas/assets/128780300/cebad872-2b93-4aba-9c6d-0449bfb4cc09">
