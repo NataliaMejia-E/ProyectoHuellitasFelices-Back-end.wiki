@@ -9,4 +9,4 @@ Mockups:
 https://www.figma.com/file/lH7yVjfnM5PK1mPjwXlcCb/Untitled?type=design&node-id=0%3A1&mode=dev&t=8ncpYALinBOBPTOQ-1
 
 Diagrama entidad-relacion
-<img width="707" alt="image" src="https://github.com/Natal-ia/Proyecto-Huellitas/assets/128780300/cebad872-2b93-4aba-9c6d-0449bfb4cc09">
+<img width="677" alt="image" src="https://github.com/Natal-ia/Proyecto-Huellitas/assets/128780300/4d1cf9db-54a3-4ac7-98d6-45f38672f1b4">
